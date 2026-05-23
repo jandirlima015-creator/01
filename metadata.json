@@ -1,0 +1,6 @@
+{
+  "name": "Barbearia Elite",
+  "description": "App de barbearia completo com agendamento online, perfil dos barbeiros e histórico de cortes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
